@@ -1,0 +1,182 @@
+{
+  "description": "CampusAssist v1 offline evaluation set (English + Tamil). Upload the 3 sample-docs first via POST /api/admin/documents. expectedAnswerKeywords: the answer passes if it contains ANY keyword (case-insensitive). expectedDocTitleContains: a citation title must contain this text (empty = any citation / not checked).",
+  "questions": [
+    {
+      "id": "q01",
+      "language": "EN",
+      "question": "What is the minimum attendance required to write the end semester examination?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "R2023",
+      "expectedAnswerKeywords": [
+        "75"
+      ]
+    },
+    {
+      "id": "q02",
+      "language": "EN",
+      "question": "My attendance is 70%. Can I still write the semester exam?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "R2023",
+      "expectedAnswerKeywords": [
+        "65",
+        "condon"
+      ]
+    },
+    {
+      "id": "q03",
+      "language": "EN",
+      "question": "What happens if my attendance is below 65%?",
+      "filters": {
+        "regulationYear": "R2023"
+      },
+      "expectFallback": false,
+      "expectedDocTitleContains": "R2023",
+      "expectedAnswerKeywords": [
+        "65"
+      ]
+    },
+    {
+      "id": "q04",
+      "language": "EN",
+      "question": "How is the continuous internal assessment of 40 marks divided?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "R2023",
+      "expectedAnswerKeywords": [
+        "CAT",
+        "Model"
+      ]
+    },
+    {
+      "id": "q05",
+      "language": "EN",
+      "question": "How is attendance calculated for lateral entry students?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "R2023",
+      "expectedAnswerKeywords": [
+        "lateral"
+      ]
+    },
+    {
+      "id": "q06",
+      "language": "EN",
+      "question": "What is the on-duty attendance limit for approved events?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "R2023",
+      "expectedAnswerKeywords": [
+        "10"
+      ]
+    },
+    {
+      "id": "q07",
+      "language": "EN",
+      "question": "What is the last date to pay the semester tuition fee without fine?",
+      "filters": {
+        "docType": "fee"
+      },
+      "expectFallback": false,
+      "expectedDocTitleContains": "Fee",
+      "expectedAnswerKeywords": [
+        "20",
+        "November"
+      ]
+    },
+    {
+      "id": "q08",
+      "language": "EN",
+      "question": "How much is the examination fee per theory course?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "Fee",
+      "expectedAnswerKeywords": [
+        "300"
+      ]
+    },
+    {
+      "id": "q09",
+      "language": "EN",
+      "question": "When can I download my hall ticket?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "",
+      "expectedAnswerKeywords": [
+        "05",
+        "December"
+      ]
+    },
+    {
+      "id": "q10",
+      "language": "EN",
+      "question": "What is the late fee if I pay the tuition fee after 30 November 2026?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "Fee",
+      "expectedAnswerKeywords": [
+        "1,000"
+      ]
+    },
+    {
+      "id": "q11",
+      "language": "TA",
+      "question": "பருவ இறுதித் தேர்வு எழுத எவ்வளவு வருகைப் பதிவு தேவை?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "",
+      "expectedAnswerKeywords": [
+        "75"
+      ]
+    },
+    {
+      "id": "q12",
+      "language": "TA",
+      "question": "கல்லூரி கட்டணம் எப்படி செலுத்துவது?",
+      "filters": {
+        "language": "TA"
+      },
+      "expectFallback": false,
+      "expectedDocTitleContains": "FAQ",
+      "expectedAnswerKeywords": [
+        "portal",
+        "அலுவலக"
+      ]
+    },
+    {
+      "id": "q13",
+      "language": "TA",
+      "question": "நூலகம் எந்த நேரத்தில் திறந்திருக்கும்?",
+      "filters": {
+        "language": "TA"
+      },
+      "expectFallback": false,
+      "expectedDocTitleContains": "FAQ",
+      "expectedAnswerKeywords": [
+        "8:30"
+      ]
+    },
+    {
+      "id": "q14",
+      "language": "TA",
+      "question": "மாற்றுச் சான்றிதழ் பெற என்ன செய்ய வேண்டும்?",
+      "filters": {},
+      "expectFallback": false,
+      "expectedDocTitleContains": "FAQ",
+      "expectedAnswerKeywords": [
+        "No Dues",
+        "7"
+      ]
+    },
+    {
+      "id": "q15",
+      "language": "EN",
+      "question": "What is the Wi-Fi password for the hostel?",
+      "filters": {},
+      "expectFallback": true,
+      "expectedDocTitleContains": "",
+      "expectedAnswerKeywords": []
+    }
+  ]
+}

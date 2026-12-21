@@ -1,0 +1,36 @@
+{
+  "name": "campus_chunks_vector_idx",
+  "type": "vectorSearch",
+  "collectionName": "chunked_docs",
+  "database": "campus_assist",
+  "definition": {
+    "fields": [
+      {
+        "type": "vector",
+        "path": "embedding",
+        "numDimensions": 1024,
+        "similarity": "cosine"
+      },
+      {
+        "type": "filter",
+        "path": "is_active"
+      },
+      {
+        "type": "filter",
+        "path": "language"
+      },
+      {
+        "type": "filter",
+        "path": "programme"
+      },
+      {
+        "type": "filter",
+        "path": "regulation_year"
+      },
+      {
+        "type": "filter",
+        "path": "doc_type"
+      }
+    ]
+  }
+}
